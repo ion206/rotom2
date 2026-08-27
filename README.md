@@ -7,6 +7,11 @@
 
 A native iOS application that extracts high-fidelity Visual-Inertial Odometry (VIO), LiDAR depth, and RGB video from Apple's ARKit and streams it directly to a ROS 2 network. 
 
+
+https://github.com/user-attachments/assets/4be814b8-a63e-4c6a-9194-900b80a327cb
+
+
+
 This repository is the **sender** half of the bridge. For the ROS 2 **receiver** package, see the [arkit_ros2_bridge](https://github.com/ion206/arkit_ros2_bridge) repository.
 
 What's New in V2?
